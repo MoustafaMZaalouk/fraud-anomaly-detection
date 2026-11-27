@@ -30,7 +30,7 @@ A random ranking would have AP of about 0.0013 and recall of about 0.002 in the 
 - Only one chronological split is evaluated. Results could change with a different cut point, and two days of data say nothing about drift over months.
 
 ## Data
-Not included. `make run` downloads the CSV from OpenML (dataset `creditcard`, id 1597) and checks its SHA-256 (`a57f43...d86`) before use. OpenML lists its licence as "Public". Original source: Worldline and the ULB Machine Learning Group. Please cite Dal Pozzolo, Caelen, Johnson and Bontempi, "Calibrating Probability with Undersampling for Unbalanced Classification", IEEE CIDM 2015, and check the provider's terms before reusing the data. Code here is MIT only.
+Not included. `make run` downloads the CSV from OpenML (dataset `creditcard`, id 1597) and checks its SHA-256 (`a57f43...d86`) before use. The dataset is commonly distributed under ODbL/DbCL, but check the provider's terms (Worldline and the ULB Machine Learning Group) before reusing it; this repo does not grant any license to the data. Please cite Dal Pozzolo, Caelen, Johnson and Bontempi, "Calibrating Probability with Undersampling for Unbalanced Classification", IEEE CIDM 2015. Code here is MIT only.
 
 ## Run
 ```
