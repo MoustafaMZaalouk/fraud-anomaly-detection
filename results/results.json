@@ -1,0 +1,103 @@
+{
+  "dataset": "ULB credit card fraud (OpenML 'creditcard', September 2013, two days)",
+  "n_rows_used": 284807,
+  "subsample_smoke_run": false,
+  "protocol": "chronological split: first 70% of transactions (by Time) train, last 30% test; fixed hyperparameters",
+  "train": {
+    "n": 199364,
+    "frauds": 384
+  },
+  "test": {
+    "n": 85443,
+    "frauds": 108
+  },
+  "alert_budget_k": 200,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "results": {
+    "isolation_forest_unsupervised": {
+      "average_precision": {
+        "mean": 0.0515,
+        "std_over_seeds": 0.0111
+      },
+      "roc_auc": {
+        "mean": 0.9439,
+        "std_over_seeds": 0.0049
+      },
+      "recall_at_200": {
+        "mean": 0.0556,
+        "std_over_seeds": 0.0556
+      },
+      "precision_at_200": {
+        "mean": 0.03,
+        "std_over_seeds": 0.03
+      },
+      "per_seed_average_precision": [
+        0.062,
+        0.0527,
+        0.0398
+      ],
+      "average_precision_bootstrap95_seed0": [
+        0.0455,
+        0.083
+      ]
+    },
+    "logreg_balanced": {
+      "average_precision": {
+        "mean": 0.7683,
+        "std_over_seeds": 0.0
+      },
+      "roc_auc": {
+        "mean": 0.9788,
+        "std_over_seeds": 0.0
+      },
+      "recall_at_200": {
+        "mean": 0.8241,
+        "std_over_seeds": 0.0
+      },
+      "precision_at_200": {
+        "mean": 0.445,
+        "std_over_seeds": 0.0
+      },
+      "per_seed_average_precision": [
+        0.7683,
+        0.7683,
+        0.7683
+      ],
+      "average_precision_bootstrap95_seed0": [
+        0.6787,
+        0.8472
+      ]
+    },
+    "lightgbm": {
+      "average_precision": {
+        "mean": 0.5134,
+        "std_over_seeds": 0.2846
+      },
+      "roc_auc": {
+        "mean": 0.8679,
+        "std_over_seeds": 0.1157
+      },
+      "recall_at_200": {
+        "mean": 0.6327,
+        "std_over_seeds": 0.1393
+      },
+      "precision_at_200": {
+        "mean": 0.3417,
+        "std_over_seeds": 0.0752
+      },
+      "per_seed_average_precision": [
+        0.1868,
+        0.645,
+        0.7084
+      ],
+      "average_precision_bootstrap95_seed0": [
+        0.1169,
+        0.249
+      ]
+    }
+  }
+}
